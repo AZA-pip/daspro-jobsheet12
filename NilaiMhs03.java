@@ -38,7 +38,7 @@ public class NilaiMhs03 {
                 }
             } while (UAS < 0 || UAS > 100);
 
-            // Input 5 nilai tugas
+            
             double totalTugas = 0;
             for (int i = 1; i <= 5; i++) {
                 do {
@@ -51,9 +51,9 @@ public class NilaiMhs03 {
                 totalTugas += tugas;
             }
             double rataTugas = totalTugas / 5;
-            sc.nextLine(); // buang sisa enter di buffer
+            sc.nextLine(); 
 
-            // Panggil kedua function
+            
             double NA = hitungNilaiAkhir(kuis, UTS, UAS, rataTugas);
             String status = tentukanStatus(NA);
 
